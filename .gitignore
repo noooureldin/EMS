@@ -1,0 +1,26 @@
+# build output
+out/
+bin/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# runtime data (created on first run)
+data/*.csv
+data/*.tmp
+
+# submission artifacts
+*.zip
+
+**/Scratch*.java

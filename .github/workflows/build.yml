@@ -1,0 +1,23 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Compile all sources
+        run: |
+          FILES=$(find src -name "*.java")
+          if [ -z "$FILES" ]; then echo "No sources yet, skipping"; exit 0; fi
+          mkdir -p out
+          javac --release 11 -Xlint:all -d out $FILES
