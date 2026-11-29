@@ -1,0 +1,695 @@
+<mxfile host="65bd71144e">
+    <diagram name="EMS Class Diagram" id="ems_classdiag_v2">
+        <mxGraphModel dx="2057" dy="1145" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="pkg_model" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;spacingLeft=10;fontSize=14;" value="package model" vertex="1">
+                    <mxGeometry height="1004" width="1660" x="80" y="2768" as="geometry"/>
+                </mxCell>
+                <mxCell id="Employee" parent="pkg_model" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b7cff0;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;br&gt;&lt;i&gt;Employee&lt;/i&gt;" vertex="1">
+                    <mxGeometry height="486" width="480" x="940" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="Employee_f" parent="Employee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- id: int&lt;br&gt;- fullName: String&lt;br&gt;- age: int&lt;br&gt;- position: String&lt;br&gt;- department: Department&lt;br&gt;- type: EmployeeType" vertex="1">
+                    <mxGeometry height="116" width="480" y="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="Employee_s" parent="Employee" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="480" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="Employee_m" parent="Employee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="# Employee(id: int, fullName: String, age: int,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;department: Department, position: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;type: EmployeeType)&lt;br&gt;&lt;i&gt;+ calculateSalary(): double&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ toCsvLine(): String&lt;/i&gt;&lt;br&gt;+ getId(): int&lt;br&gt;+ setId(id: int): void&lt;br&gt;+ getFullName(): String&lt;br&gt;+ setFullName(fullName: String): void&lt;br&gt;+ getAge(): int&lt;br&gt;+ setAge(age: int): void&lt;br&gt;+ getPosition(): String&lt;br&gt;+ setPosition(position: String): void&lt;br&gt;+ getDepartment(): Department&lt;br&gt;+ setDepartment(department: Department): void&lt;br&gt;+ getType(): EmployeeType&lt;br&gt;+ toString(): String" vertex="1">
+                    <mxGeometry height="314" width="480" y="172" as="geometry"/>
+                </mxCell>
+                <mxCell id="FullTimeEmployee" parent="pkg_model" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b7cff0;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="FullTimeEmployee" vertex="1">
+                    <mxGeometry height="270" width="320" x="940" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="FullTimeEmployee_f" parent="FullTimeEmployee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- basicSalary: double&lt;br&gt;- bonus: double" vertex="1">
+                    <mxGeometry height="44" width="320" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="FullTimeEmployee_s" parent="FullTimeEmployee" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="320" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="FullTimeEmployee_m" parent="FullTimeEmployee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ FullTimeEmployee(id: int, fullName: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;age: int, department: Department,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;position: String, basicSalary: double,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;bonus: double)&lt;br&gt;+ calculateSalary(): double&lt;br&gt;+ toCsvLine(): String&lt;br&gt;+ getBasicSalary(): double&lt;br&gt;+ setBasicSalary(basicSalary: double): void&lt;br&gt;+ getBonus(): double&lt;br&gt;+ setBonus(bonus: double): void" vertex="1">
+                    <mxGeometry height="188" width="320" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="PartTimeEmployee" parent="pkg_model" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b7cff0;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="PartTimeEmployee" vertex="1">
+                    <mxGeometry height="270" width="320" x="1300" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="PartTimeEmployee_f" parent="PartTimeEmployee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- hourlyRate: double&lt;br&gt;- hoursWorked: double" vertex="1">
+                    <mxGeometry height="44" width="320" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="PartTimeEmployee_s" parent="PartTimeEmployee" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="320" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="PartTimeEmployee_m" parent="PartTimeEmployee" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ PartTimeEmployee(id: int, fullName: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;age: int, department: Department,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;position: String, hourlyRate: double,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;hoursWorked: double)&lt;br&gt;+ calculateSalary(): double&lt;br&gt;+ toCsvLine(): String&lt;br&gt;+ getHourlyRate(): double&lt;br&gt;+ setHourlyRate(hourlyRate: double): void&lt;br&gt;+ getHoursWorked(): double&lt;br&gt;+ setHoursWorked(hoursWorked: double): void" vertex="1">
+                    <mxGeometry height="188" width="320" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="Department" parent="pkg_model" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b7cff0;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="Department" vertex="1">
+                    <mxGeometry height="198" width="280" x="40" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="Department_f" parent="Department" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- id: int&lt;br&gt;- name: String" vertex="1">
+                    <mxGeometry height="44" width="280" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="Department_s" parent="Department" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="280" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="Department_m" parent="Department" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ Department(id: int, name: String)&lt;br&gt;+ getId(): int&lt;br&gt;+ getName(): String&lt;br&gt;+ setName(name: String): void&lt;br&gt;+ toCsvLine(): String&lt;br&gt;+ toString(): String" vertex="1">
+                    <mxGeometry height="116" width="280" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeType" parent="pkg_model" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b7cff0;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;EmployeeType" vertex="1">
+                    <mxGeometry height="144" width="300" x="40" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeType_f" parent="EmployeeType" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="FULL_TIME&lt;br&gt;PART_TIME" vertex="1">
+                    <mxGeometry height="44" width="300" y="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeType_s" parent="EmployeeType" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeType_m" parent="EmployeeType" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ getLabel(): String&lt;br&gt;&lt;u&gt;+ fromLabel(label: String): EmployeeType&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="44" width="300" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="e29" edge="1" parent="pkg_model" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.3025;exitPerimeter=0;entryX=1;entryY=0.7424;entryPerimeter=0;endArrow=open;endFill=0;" value="department">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                        <mxPoint x="940" y="152.01499999999987" as="sourcePoint"/>
+                        <mxPoint x="320" y="151.9951999999994" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e29_src" connectable="0" parent="e29" style="edgeLabel;resizable=0;html=1;labelBackgroundColor=#ffffff;align=left;verticalAlign=bottom;" value="*" vertex="1">
+                    <mxGeometry relative="1" x="-1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e29_tgt" connectable="0" parent="e29" style="edgeLabel;resizable=0;html=1;labelBackgroundColor=#ffffff;align=right;verticalAlign=bottom;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="1" as="geometry">
+                        <mxPoint x="20" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pkg_service" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;spacingLeft=10;fontSize=14;" value="package service" vertex="1">
+                    <mxGeometry height="664" width="3110" x="300" y="1352" as="geometry"/>
+                </mxCell>
+                <mxCell id="AuthService" parent="pkg_service" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="AuthService" vertex="1">
+                    <mxGeometry height="126" width="240" x="2830" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="AuthService_f" parent="AuthService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- USERNAME: String&lt;br&gt;- PASSWORD: String" vertex="1">
+                    <mxGeometry height="44" width="240" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="AuthService_s" parent="AuthService" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="AuthService_m" parent="AuthService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ authenticate(username: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;password: String): boolean" vertex="1">
+                    <mxGeometry height="44" width="240" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeManager" parent="pkg_service" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="EmployeeManager" vertex="1">
+                    <mxGeometry height="414" width="480" x="700" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeManager_f" parent="EmployeeManager" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- employees: List&amp;lt;Employee&amp;gt;&lt;br&gt;- departmentManager: DepartmentManager&lt;br&gt;- fileHandler: FileHandler" vertex="1">
+                    <mxGeometry height="62" width="480" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeManager_s" parent="EmployeeManager" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="480" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeManager_m" parent="EmployeeManager" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ EmployeeManager(departmentManager: DepartmentManager,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fileHandler: FileHandler)&lt;br&gt;+ loadData(): void&lt;br&gt;+ addEmployee(employee: Employee): void&lt;br&gt;+ updateEmployee(originalId: int,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;updated: Employee): void&lt;br&gt;+ deleteEmployee(id: int): void&lt;br&gt;+ getAllEmployees(): List&amp;lt;Employee&amp;gt;&lt;br&gt;+ searchById(id: int): Employee&lt;br&gt;+ searchByName(name: String): List&amp;lt;Employee&amp;gt;&lt;br&gt;+ filterByDepartment(name: String): List&amp;lt;Employee&amp;gt;&lt;br&gt;+ getDepartments(): List&amp;lt;Department&amp;gt;&lt;br&gt;+ removeDepartment(departmentId: int): void&lt;br&gt;+ isIdTaken(id: int): boolean&lt;br&gt;- checkUniqueId(id: int, ignoreId: int): void&lt;br&gt;- checkDepartmentExists(department: Department): void&lt;br&gt;- saveEmployees(): void" vertex="1">
+                    <mxGeometry height="314" width="480" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentManager" parent="pkg_service" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="DepartmentManager" vertex="1">
+                    <mxGeometry height="324" width="440" x="40" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentManager_f" parent="DepartmentManager" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- departments: List&amp;lt;Department&amp;gt;&lt;br&gt;- fileHandler: FileHandler" vertex="1">
+                    <mxGeometry height="44" width="440" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentManager_s" parent="DepartmentManager" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="440" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentManager_m" parent="DepartmentManager" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ DepartmentManager(fileHandler: FileHandler)&lt;br&gt;+ loadData(): void&lt;br&gt;+ addDepartment(department: Department): void&lt;br&gt;+ renameDepartment(id: int, newName: String): void&lt;br&gt;+ deleteDepartment(id: int): void&lt;br&gt;+ getAllDepartments(): List&amp;lt;Department&amp;gt;&lt;br&gt;+ findById(id: int): Department&lt;br&gt;+ findByName(name: String): Department&lt;br&gt;+ isIdTaken(id: int): boolean&lt;br&gt;+ isNameTaken(name: String): boolean&lt;br&gt;- indexOf(id: int): int&lt;br&gt;- seedDefaultDepartments(): void&lt;br&gt;- saveDepartments(): void" vertex="1">
+                    <mxGeometry height="242" width="440" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="Validator" parent="pkg_service" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;utility&amp;gt;&amp;gt;&lt;br&gt;Validator" vertex="1">
+                    <mxGeometry height="356" width="320" x="1290" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="Validator_f" parent="Validator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ FIELD_ID, FIELD_NAME, FIELD_AGE,&lt;/u&gt;&lt;br&gt;&lt;u&gt;FIELD_POSITION, FIELD_DEPARTMENT,&lt;/u&gt;&lt;br&gt;&lt;u&gt;FIELD_TYPE, FIELD_BASIC, FIELD_BONUS,&lt;/u&gt;&lt;br&gt;&lt;u&gt;FIELD_RATE, FIELD_HOURS, FIELD_DEPT_ID,&lt;/u&gt;&lt;br&gt;&lt;u&gt;FIELD_DEPT_NAME: String {final}&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="98" width="320" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="Validator_s" parent="Validator" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="320" y="142" as="geometry"/>
+                </mxCell>
+                <mxCell id="Validator_m" parent="Validator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ parseInt(text: String,&lt;/u&gt;&lt;br&gt;&lt;u&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fieldName: String): int&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ parseNonNegativeDouble(text: String,&lt;/u&gt;&lt;br&gt;&lt;u&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fieldName: String): double&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ requireNonBlank(value: String,&lt;/u&gt;&lt;br&gt;&lt;u&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fieldName: String): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ requirePositive(value: int,&lt;/u&gt;&lt;br&gt;&lt;u&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fieldName: String): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ requireNonNegative(value: double,&lt;/u&gt;&lt;br&gt;&lt;u&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fieldName: String): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ validateEmployee(employee: Employee): void&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="206" width="320" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="ValidationException" parent="pkg_service" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=62;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;exception&amp;gt;&amp;gt;&lt;br&gt;ValidationException&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends RuntimeException&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="158" width="300" x="1720" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="ValidationException_f" parent="ValidationException" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- fieldName: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="ValidationException_s" parent="ValidationException" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="88" as="geometry"/>
+                </mxCell>
+                <mxCell id="ValidationException_m" parent="ValidationException" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ ValidationException(fieldName: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;message: String)&lt;br&gt;+ getFieldName(): String" vertex="1">
+                    <mxGeometry height="62" width="300" y="96" as="geometry"/>
+                </mxCell>
+                <mxCell id="ValidationNote" parent="pkg_service" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Validation flow&lt;br&gt;1. EmployeeFormPanel validates each field live&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(Validator.parseInt, requireNonBlank, ...)&lt;br&gt;2. ValidationException carries fieldName:&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;the form highlights that field + shows the message&lt;br&gt;3. EmployeeManager re-validates (validateEmployee) +&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;unique ID + department&lt;br&gt;4. FileHandler writes atomically (temp file + rename)&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;so invalid data never corrupts the stored files" vertex="1">
+                    <mxGeometry height="160" width="460" x="1290" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="ConventionsNote" parent="pkg_service" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Design conventions&lt;br&gt;- ValidationException and DataStorageException are unchecked&lt;br&gt;&amp;nbsp;&amp;nbsp;(extend RuntimeException); every GUI handler catches both&lt;br&gt;- Managers return copies of their lists; searchById returns null&lt;br&gt;&amp;nbsp;&amp;nbsp;when nothing matches&lt;br&gt;- Managers re-validate and undo the in-memory change if saving fails&lt;br&gt;- Text fields must not contain commas or line breaks (CSV safety)&lt;br&gt;- Departments are deleted through EmployeeManager.removeDepartment" vertex="1">
+                    <mxGeometry height="138" width="640" x="1890" y="288" as="geometry"/>
+                </mxCell>
+                <mxCell id="GIOhLek86kg2-M7NEuAQ-2" edge="1" parent="pkg_service" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" value="">
+                    <mxGeometry relative="1" width="100" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="1980" y="228" as="sourcePoint"/>
+                        <mxPoint x="1980" y="288" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pkg_storage" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;spacingLeft=10;fontSize=14;" value="package storage" vertex="1">
+                    <mxGeometry height="632" width="860" x="460" y="2026" as="geometry"/>
+                </mxCell>
+                <mxCell id="FileHandler" parent="pkg_storage" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#efa9a5;strokeColor=#b85450;swimlaneFillColor=#ffffff;" value="FileHandler" vertex="1">
+                    <mxGeometry height="306" width="500" x="180" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="FileHandler_f" parent="FileHandler" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- employeesFile: String&lt;br&gt;- departmentsFile: String" vertex="1">
+                    <mxGeometry height="44" width="500" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="FileHandler_s" parent="FileHandler" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="500" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="FileHandler_m" parent="FileHandler" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ FileHandler(employeesFile: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;departmentsFile: String)&lt;br&gt;+ saveDepartments(departments: List&amp;lt;Department&amp;gt;): void&lt;br&gt;+ loadDepartments(): List&amp;lt;Department&amp;gt;&lt;br&gt;+ saveEmployees(employees: List&amp;lt;Employee&amp;gt;): void&lt;br&gt;+ loadEmployees(departments: List&amp;lt;Department&amp;gt;): List&amp;lt;Employee&amp;gt;&lt;br&gt;- parseEmployee(line: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;departments: List&amp;lt;Department&amp;gt;): Employee&lt;br&gt;- parseDepartment(line: String): Department&lt;br&gt;- writeAtomically(path: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;lines: List&amp;lt;String&amp;gt;): void&lt;br&gt;- ensureFileExists(path: String): void" vertex="1">
+                    <mxGeometry height="224" width="500" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="DataStorageException" parent="pkg_storage" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=62;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#efa9a5;strokeColor=#b85450;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;exception&amp;gt;&amp;gt;&lt;br&gt;DataStorageException&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends RuntimeException&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="106" width="280" x="40" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="DataStorageException_m" parent="DataStorageException" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ DataStorageException(message: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;cause: Throwable)" vertex="1">
+                    <mxGeometry height="44" width="280" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="FileFormatNote" parent="pkg_storage" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#b85450;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="File format (CSV, one record per line)&lt;br&gt;departments.csv:&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;id,name&lt;br&gt;employees.csv:&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;FULL_TIME,id,name,age,deptId,position,basicSalary,bonus&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;PART_TIME,id,name,age,deptId,position,hourlyRate,hoursWorked" vertex="1">
+                    <mxGeometry height="112" width="440" x="380" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="pkg_gui" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;spacingLeft=10;fontSize=14;" value="package gui" vertex="1">
+                    <mxGeometry height="1102" width="3130" x="300" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="Main" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="Main" vertex="1">
+                    <mxGeometry height="162" width="300" x="1980" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="Main_f" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;- departmentManager: DepartmentManager&lt;/u&gt;&lt;br&gt;&lt;u&gt;- employeeManager: EmployeeManager&lt;/u&gt;&lt;br&gt;&lt;u&gt;- authService: AuthService&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="62" width="300" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="Main_s" parent="Main" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="Main_m" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ main(args: String[]): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;- showLogin(): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;- showMain(): void&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="62" width="300" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="Theme" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="Theme" vertex="1">
+                    <mxGeometry height="324" width="420" x="560" y="38" as="geometry"/>
+                </mxCell>
+                <mxCell id="Theme_f" parent="Theme" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ PRIMARY, SIDEBAR, BACKGROUND, SURFACE,&lt;/u&gt;&lt;br&gt;&lt;u&gt;TEXT, MUTED, BORDER, SUCCESS, ERROR: Color&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ BASE_FONT: Font&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="62" width="420" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="Theme_s" parent="Theme" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="420" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="Theme_m" parent="Theme" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ applyLookAndFeel(): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ styleButton(button: JButton, kind: String): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ styleSidebarButton(button: JButton, active: boolean): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ styleField(field: JTextField): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ markInvalid(field), markValid(field): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ setInvalid(field: JTextField, invalid: boolean): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ clearInvalidOnEdit(field: JTextField): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ styleTable(table: JTable): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ styleCombo(box), styleScrollPane(pane): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ createTitle, createFieldLabel, createHint(text): JLabel&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ createCard(): JPanel&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ font(style: int, size: float): Font&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="224" width="420" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="Refreshable" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;Refreshable" vertex="1">
+                    <mxGeometry height="66" width="330" x="1690" y="960" as="geometry"/>
+                </mxCell>
+                <mxCell id="Refreshable_m" parent="Refreshable" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;+ refresh(): void&lt;/i&gt;" vertex="1">
+                    <mxGeometry height="26" width="330" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="LoginFrame" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="LoginFrame&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JFrame&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="284" width="280" x="2810" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="LoginFrame_f" parent="LoginFrame" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- usernameField: JTextField&lt;br&gt;- passwordField: JPasswordField&lt;br&gt;- loginButton: JButton&lt;br&gt;- exitButton: JButton&lt;br&gt;- authService: AuthService&lt;br&gt;- onLoginSuccess: Runnable" vertex="1">
+                    <mxGeometry height="116" width="280" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="LoginFrame_s" parent="LoginFrame" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="280" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="LoginFrame_m" parent="LoginFrame" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ LoginFrame(authService: AuthService,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;onLoginSuccess: Runnable)&lt;br&gt;- initComponents(): void&lt;br&gt;- validateInput(): boolean&lt;br&gt;- handleLogin(): void&lt;br&gt;- handleExit(): void" vertex="1">
+                    <mxGeometry height="116" width="280" y="168" as="geometry"/>
+                </mxCell>
+                <mxCell id="MainFrame" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="MainFrame&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JFrame&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="356" width="480" x="1320" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="MainFrame_f" parent="MainFrame" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;+ DASHBOARD, ADD, VIEW, SEARCH,&lt;/u&gt;&lt;br&gt;&lt;u&gt;DEPARTMENTS: String {final}&lt;/u&gt;&lt;br&gt;- cardLayout: CardLayout&lt;br&gt;- contentPanel: JPanel&lt;br&gt;- dashboardPanel: DashboardPanel&lt;br&gt;- addEmployeePanel: AddEmployeePanel&lt;br&gt;- searchUpdatePanel: SearchUpdatePanel&lt;br&gt;- viewEmployeesPanel: ViewEmployeesPanel&lt;br&gt;- departmentPanel: DepartmentPanel&lt;br&gt;- onLogout: Runnable" vertex="1">
+                    <mxGeometry height="188" width="480" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="MainFrame_s" parent="MainFrame" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="480" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="MainFrame_m" parent="MainFrame" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ MainFrame(employeeManager: EmployeeManager,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;departmentManager: DepartmentManager,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;onLogout: Runnable)&lt;br&gt;- buildNavigationBar(): void&lt;br&gt;+ showPanel(name: String): void&lt;br&gt;- handleLogout(): void" vertex="1">
+                    <mxGeometry height="116" width="480" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="DashboardPanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="DashboardPanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="122" width="180" x="2510" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="DashboardPanel_f" parent="DashboardPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- welcomeLabel: JLabel" vertex="1">
+                    <mxGeometry height="26" width="180" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="DashboardPanel_s" parent="DashboardPanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="180" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="DashboardPanel_m" parent="DashboardPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ DashboardPanel()&lt;br&gt;- initComponents(): void" vertex="1">
+                    <mxGeometry height="44" width="180" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="AddEmployeePanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="AddEmployeePanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel · implements Refreshable&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="230" width="380" x="550" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="AddEmployeePanel_f" parent="AddEmployeePanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- employeeManager: EmployeeManager&lt;br&gt;- form: EmployeeFormPanel&lt;br&gt;- addButton: JButton&lt;br&gt;- clearButton: JButton" vertex="1">
+                    <mxGeometry height="80" width="380" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="AddEmployeePanel_s" parent="AddEmployeePanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="380" y="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="AddEmployeePanel_m" parent="AddEmployeePanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ AddEmployeePanel(employeeManager: EmployeeManager)&lt;br&gt;- initComponents(): void&lt;br&gt;+ refresh(): void&lt;br&gt;- handleAdd(): void&lt;br&gt;- handleClear(): void" vertex="1">
+                    <mxGeometry height="98" width="380" y="132" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeFormPanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="EmployeeFormPanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="482" width="380" x="1040" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeFormPanel_f" parent="EmployeeFormPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- idField: JTextField&lt;br&gt;- nameField: JTextField&lt;br&gt;- ageField: JTextField&lt;br&gt;- positionField: JTextField&lt;br&gt;- departmentCombo: JComboBox&amp;lt;Department&amp;gt;&lt;br&gt;- typeCombo: JComboBox&amp;lt;EmployeeType&amp;gt;&lt;br&gt;- basicSalaryField: JTextField&lt;br&gt;- bonusField: JTextField&lt;br&gt;- hourlyRateField: JTextField&lt;br&gt;- hoursWorkedField: JTextField&lt;br&gt;- errorLabels: Map&amp;lt;String, JLabel&amp;gt;" vertex="1">
+                    <mxGeometry height="206" width="380" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeFormPanel_s" parent="EmployeeFormPanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="380" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="EmployeeFormPanel_m" parent="EmployeeFormPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ EmployeeFormPanel()&lt;br&gt;- initComponents(): void&lt;br&gt;- onTypeChanged(): void&lt;br&gt;- validateField(fieldName: String): boolean&lt;br&gt;- showFieldError(fieldName: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;message: String): void&lt;br&gt;- clearErrors(): void&lt;br&gt;+ highlightInvalid(e: ValidationException): void&lt;br&gt;+ setDepartments(departments: List&amp;lt;Department&amp;gt;): void&lt;br&gt;+ buildEmployee(): Employee&lt;br&gt;+ loadEmployee(employee: Employee): void&lt;br&gt;+ clearForm(): void" vertex="1">
+                    <mxGeometry height="224" width="380" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="SearchUpdatePanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="SearchUpdatePanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel · implements Refreshable&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="320" width="380" x="1530" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="SearchUpdatePanel_f" parent="SearchUpdatePanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- employeeManager: EmployeeManager&lt;br&gt;- form: EmployeeFormPanel&lt;br&gt;- searchByCombo: JComboBox&amp;lt;String&amp;gt;&lt;br&gt;- searchField: JTextField&lt;br&gt;- resultsTable: JTable&lt;br&gt;- tableModel: DefaultTableModel&lt;br&gt;- selectedEmployeeId: int" vertex="1">
+                    <mxGeometry height="134" width="380" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="SearchUpdatePanel_s" parent="SearchUpdatePanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="380" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="SearchUpdatePanel_m" parent="SearchUpdatePanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ SearchUpdatePanel(employeeManager: EmployeeManager)&lt;br&gt;- initComponents(): void&lt;br&gt;- handleSearch(): void&lt;br&gt;- handleRowSelected(): void&lt;br&gt;- handleUpdate(): void&lt;br&gt;- showResults(employees: List&amp;lt;Employee&amp;gt;): void&lt;br&gt;+ refresh(): void" vertex="1">
+                    <mxGeometry height="134" width="380" y="186" as="geometry"/>
+                </mxCell>
+                <mxCell id="ViewEmployeesPanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="ViewEmployeesPanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel · implements Refreshable&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="248" width="380" x="2020" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="ViewEmployeesPanel_f" parent="ViewEmployeesPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- employeeManager: EmployeeManager&lt;br&gt;- employeeTable: JTable&lt;br&gt;- tableModel: DefaultTableModel&lt;br&gt;- departmentFilterCombo: JComboBox&amp;lt;String&amp;gt;" vertex="1">
+                    <mxGeometry height="80" width="380" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="ViewEmployeesPanel_s" parent="ViewEmployeesPanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="380" y="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="ViewEmployeesPanel_m" parent="ViewEmployeesPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ ViewEmployeesPanel(employeeManager: EmployeeManager)&lt;br&gt;- initComponents(): void&lt;br&gt;+ refresh(): void&lt;br&gt;+ refreshTable(): void&lt;br&gt;- handleFilter(): void&lt;br&gt;- handleDelete(): void" vertex="1">
+                    <mxGeometry height="116" width="380" y="132" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentPanel" parent="pkg_gui" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="DepartmentPanel&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#555555;&quot;&gt;extends JPanel · implements Refreshable&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="410" width="400" x="40" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentPanel_f" parent="DepartmentPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="- departmentManager: DepartmentManager&lt;br&gt;- employeeManager: EmployeeManager&lt;br&gt;- idField: JTextField&lt;br&gt;- nameField: JTextField&lt;br&gt;- departmentTable: JTable&lt;br&gt;- tableModel: DefaultTableModel&lt;br&gt;- selectedId: int&lt;br&gt;- updating: boolean" vertex="1">
+                    <mxGeometry height="152" width="400" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentPanel_s" parent="DepartmentPanel" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="400" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="DepartmentPanel_m" parent="DepartmentPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="+ DepartmentPanel(departmentManager: DepartmentManager,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;employeeManager: EmployeeManager)&lt;br&gt;- initComponents(): void&lt;br&gt;+ refresh(): void&lt;br&gt;- refreshTable(): void&lt;br&gt;- handleRowSelected(): void&lt;br&gt;- clearForm(): void&lt;br&gt;- setIdEditable(editable: boolean): void&lt;br&gt;- handleAdd(): void&lt;br&gt;- handleRename(): void&lt;br&gt;- handleDelete(): void" vertex="1">
+                    <mxGeometry height="206" width="400" y="204" as="geometry"/>
+                </mxCell>
+                <mxCell id="ThemeNote" parent="pkg_gui" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Theme = shared look &amp;amp; feel&lt;br&gt;Used by every GUI class (LoginFrame, MainFrame&lt;br&gt;and all panels): colors, fonts, styled buttons /&lt;br&gt;tables and valid / invalid field borders." vertex="1">
+                    <mxGeometry height="80" width="420" x="40" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="MainNote" parent="pkg_gui" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Main wires the whole app&lt;br&gt;1. creates FileHandler, DepartmentManager,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;EmployeeManager and AuthService&lt;br&gt;2. loads departments BEFORE employees&lt;br&gt;3. shows LoginFrame, then MainFrame&lt;br&gt;4. the same managers are reused after logout" vertex="1">
+                    <mxGeometry height="100" width="420" x="2040" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5" edge="1" parent="pkg_gui" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.8090;exitPerimeter=0;" value="«uses» refresh()">
+                    <mxGeometry relative="1" x="-0.0633" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="1960" y="330"/>
+                        </Array>
+                        <mxPoint x="1800" y="330.00400000000013" as="sourcePoint"/>
+                        <mxPoint x="1960" y="960" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="pkg_gui" style="rounded=0;html=1;labelBackgroundColor=#ffffff;entryX=0.5;entryY=0;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" value="departmentPanel">
+                    <mxGeometry relative="1" x="0.8921" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="900" y="390"/>
+                            <mxPoint x="230" y="390"/>
+                        </Array>
+                        <mxPoint x="1320" y="390" as="sourcePoint"/>
+                        <mxPoint x="230" y="580" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="pkg_gui" source="MainFrame_m" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.999;exitY=0.679;exitPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;exitDx=0;exitDy=0;" value="dashboardPanel">
+                    <mxGeometry relative="1" x="0.7693" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="1853.7600000000002" y="390"/>
+                            <mxPoint x="2600" y="390"/>
+                        </Array>
+                        <mxPoint x="1799.9999999999998" y="386.67600000000004" as="sourcePoint"/>
+                        <mxPoint x="2600" y="580" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="pkg_gui" source="ThemeNote" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitPerimeter=0;dashed=1;endArrow=none;entryX=0;entryY=0.677;entryDx=0;entryDy=0;entryPerimeter=0;" target="Theme_f" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                        <mxPoint x="550" y="110" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="Main" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.2469;exitPerimeter=0;entryX=0;entryY=0.1408;entryPerimeter=0;dashed=1;endArrow=open;endFill=0;" target="LoginFrame" value="«creates»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="Main" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.2469;exitPerimeter=0;entryX=1;entryY=0.1124;entryPerimeter=0;dashed=1;endArrow=open;endFill=0;" target="MainFrame" value="«creates»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="LoginFrame" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="AuthService" value="authService">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="«uses»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                        <mxPoint x="1620" y="200" as="sourcePoint"/>
+                        <mxPoint x="1280" y="200" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="MainFrame" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.0789;entryY=0;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" target="SearchUpdatePanel" value="searchUpdatePanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="MainFrame" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.1562;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" target="AddEmployeePanel" value="addEmployeePanel">
+                    <mxGeometry relative="1" x="0.8935" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="1695" y="540"/>
+                            <mxPoint x="1040" y="540"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="MainFrame" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.8854;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" target="ViewEmployeesPanel" value="viewEmployeesPanel">
+                    <mxGeometry relative="1" x="0.8626" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="2045" y="540"/>
+                            <mxPoint x="2510" y="540"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="AddEmployeePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.2609;exitPerimeter=0;entryX=0;entryY=0.1245;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" target="EmployeeFormPanel" value="form">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="SearchUpdatePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.1875;exitPerimeter=0;entryX=1;entryY=0.1245;entryPerimeter=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;" target="EmployeeFormPanel" value="form">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="AddEmployeePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.6974;exitY=1;exitPerimeter=0;entryX=0.2396;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="EmployeeManager" value="employeeManager">
+                    <mxGeometry relative="1" x="0.21" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e13" edge="1" parent="1" source="DepartmentPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.85;exitY=1;exitPerimeter=0;entryX=0.0833;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="EmployeeManager" value="employeeManager">
+                    <mxGeometry relative="1" x="0.7529" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="680" y="1212"/>
+                            <mxPoint x="1040" y="1212"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e14" edge="1" parent="1" source="SearchUpdatePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.1316;exitY=1;exitPerimeter=0;entryX=0.7708;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="EmployeeManager" value="employeeManager">
+                    <mxGeometry relative="1" x="0.053" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="1880" y="1212"/>
+                            <mxPoint x="1370" y="1212"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e15" edge="1" parent="1" source="ViewEmployeesPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.1316;exitY=1;exitPerimeter=0;entryX=0.875;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="EmployeeManager" value="employeeManager">
+                    <mxGeometry relative="1" x="0.1601" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="2370" y="1262"/>
+                            <mxPoint x="1420" y="1262"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="DepartmentPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.575;exitY=1;exitPerimeter=0;entryX=0.5227;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="DepartmentManager" value="departmentManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="EmployeeManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.1691;exitPerimeter=0;entryX=1;entryY=0.2161;entryPerimeter=0;endArrow=open;endFill=0;" target="DepartmentManager" value="departmentManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e18" edge="1" parent="1" source="EmployeeManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.1691;exitPerimeter=0;entryX=0;entryY=0.1966;entryPerimeter=0;dashed=1;endArrow=open;endFill=0;" target="Validator" value="«uses»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e19" edge="1" parent="1" source="Validator" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.1573;exitPerimeter=0;entryX=0;entryY=0.3544;entryPerimeter=0;dashed=1;endArrow=open;endFill=0;" target="ValidationException" value="«throws»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e20" edge="1" parent="1" source="ValidationNote" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.3478;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;dashed=1;endArrow=none;" target="Validator" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e21" edge="1" parent="1" source="EmployeeManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.125;exitY=1;exitPerimeter=0;entryX=0.84;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="FileHandler" value="fileHandler">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e22" edge="1" parent="1" source="DepartmentManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.9091;exitY=1;exitPerimeter=0;entryX=0.2;entryY=0;entryPerimeter=0;endArrow=open;endFill=0;" target="FileHandler" value="fileHandler">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e23" edge="1" parent="1" source="EmployeeManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.9167;exitY=1;exitPerimeter=0;entryX=0.875;entryY=0;entryPerimeter=0;startArrow=diamond;startFill=0;startSize=14;endArrow=open;endFill=0;" target="Employee" value="employees 0..*">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e24" edge="1" parent="1" source="DepartmentManager" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.0909;exitY=1;exitPerimeter=0;entryX=0.9286;entryY=0;entryPerimeter=0;startArrow=diamond;startFill=0;startSize=14;endArrow=open;endFill=0;" target="Department" value="departments 0..*">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e25" edge="1" parent="1" source="FileHandler" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.14;exitY=1;exitPerimeter=0;entryX=0.75;entryY=0;entryPerimeter=0;dashed=1;endArrow=open;endFill=0;" target="DataStorageException" value="«throws»">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e26" edge="1" parent="1" source="FileFormatNote" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.3409;exitY=0;exitPerimeter=0;entryX=0.7;entryY=1;entryPerimeter=0;dashed=1;endArrow=none;" target="FileHandler" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e27" edge="1" parent="1" source="FullTimeEmployee" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.375;exitY=0;exitPerimeter=0;entryX=0.25;entryY=1;entryPerimeter=0;endArrow=block;endFill=0;endSize=12;" target="Employee" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e28" edge="1" parent="1" source="PartTimeEmployee" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0.1875;exitY=0;exitPerimeter=0;entryX=0.875;entryY=1;entryPerimeter=0;endArrow=block;endFill=0;endSize=12;" target="Employee" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e30" edge="1" parent="1" source="Employee" style="rounded=0;html=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.3395;exitPerimeter=0;entryX=1;entryY=0.5209;entryPerimeter=0;endArrow=open;endFill=0;" target="EmployeeType" value="type">
+                    <mxGeometry relative="1" x="0.6429" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="710" y="3003"/>
+                            <mxPoint x="710" y="3215"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="r1" edge="1" parent="1" source="AddEmployeePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=block;endFill=0;endSize=12;exitX=0.1316;exitY=1;exitPerimeter=0;entryX=0.2;entryY=1;entryPerimeter=0;" target="Refreshable" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="900" y="1132"/>
+                            <mxPoint x="2056" y="1132"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="r2" edge="1" parent="1" source="DepartmentPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=block;endFill=0;endSize=12;exitX=0.15;exitY=1;exitPerimeter=0;entryX=0.4;entryY=1;entryPerimeter=0;" target="Refreshable" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="400" y="1132"/>
+                            <mxPoint x="2122" y="1132"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="r3" edge="1" parent="1" source="SearchUpdatePanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=block;endFill=0;endSize=12;exitX=0.5263;exitY=1;exitPerimeter=0;entryX=0.1212;entryY=0;entryPerimeter=0;" target="Refreshable" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4" edge="1" parent="1" source="ViewEmployeesPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=block;endFill=0;endSize=12;exitX=0.0395;exitY=1;exitPerimeter=0;entryX=0.9;entryY=0;entryPerimeter=0;" target="Refreshable" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2335" y="955"/>
+                            <mxPoint x="2287" y="955"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="f1" edge="1" parent="1" source="EmployeeFormPanel" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=0.947;exitY=1;exitPerimeter=0;entryX=0.344;entryY=0;entryPerimeter=0;" target="Validator" value="«uses»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" edge="1" parent="1" source="EmployeeFormPanel_m" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=0.369;exitY=1.006;exitPerimeter=0;entryX=0.267;entryY=0;entryPerimeter=0;exitDx=0;exitDy=0;" target="ValidationException" value="«catches»">
+                    <mxGeometry relative="1" x="0.18" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1480" y="1312"/>
+                            <mxPoint x="2100" y="1312"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n1" edge="1" parent="1" source="MainNote" style="rounded=0;html=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;exitX=0.2;exitY=0;exitPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2424" y="282" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_box" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;spacingLeft=10;fontSize=14;" value="Legend" vertex="1">
+                    <mxGeometry height="617" width="640" x="2765" y="3033" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Package colors&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="300" x="2792" y="3088" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+                    <mxGeometry height="22" width="60" x="2796" y="3118" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_ct0" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="model: data classes (Employee, Department, EmployeeType)" vertex="1">
+                    <mxGeometry height="26" width="520" x="2872" y="3116" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+                    <mxGeometry height="22" width="60" x="2796" y="3150" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_ct1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="service: business logic (managers, validator, login check)" vertex="1">
+                    <mxGeometry height="26" width="520" x="2872" y="3148" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+                    <mxGeometry height="22" width="60" x="2796" y="3182" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_ct2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="storage: file handling (CSV)" vertex="1">
+                    <mxGeometry height="26" width="520" x="2872" y="3180" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+                    <mxGeometry height="22" width="60" x="2796" y="3214" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_ct3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="gui: Swing windows and panels" vertex="1">
+                    <mxGeometry height="26" width="520" x="2872" y="3212" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_cn" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="22" width="60" x="2796" y="3246" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_cnt" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="note: a design decision or a flow explanation" vertex="1">
+                    <mxGeometry height="26" width="520" x="2872" y="3244" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Relationships&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="300" x="2792" y="3288" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l0" edge="1" parent="1" style="endArrow=block;endFill=0;endSize=12;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3330" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3330" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Inheritance (extends)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3316" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l1" edge="1" parent="1" style="dashed=1;endArrow=block;endFill=0;endSize=12;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3364" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3364" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Realization (implements an interface)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3350" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l2" edge="1" parent="1" style="endArrow=open;endFill=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3398" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3398" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Association (a field or reference to another class)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3384" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l3" edge="1" parent="1" style="dashed=1;endArrow=open;endFill=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3432" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3432" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Dependency (uses, creates, throws, catches)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3418" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l4" edge="1" parent="1" style="startArrow=diamondThin;startFill=1;startSize=14;endArrow=open;endFill=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3466" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3466" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt4" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Composition (the whole creates and owns its parts)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3452" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l5" edge="1" parent="1" style="startArrow=diamond;startFill=0;startSize=14;endArrow=open;endFill=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2796" y="3500" as="sourcePoint"/>
+                        <mxPoint x="2860" y="3500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt5" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="Aggregation (holds a collection of objects)" vertex="1">
+                    <mxGeometry height="28" width="520" x="2876" y="3486" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Members and multiplicity&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="400" x="2792" y="3530" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_m1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="+ public &amp;nbsp;&amp;nbsp; - private &amp;nbsp;&amp;nbsp; # protected" vertex="1">
+                    <mxGeometry height="24" width="600" x="2796" y="3558" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_m2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;u&gt;underlined&lt;/u&gt; = static &amp;nbsp;&amp;nbsp; &lt;i&gt;italic&lt;/i&gt; = abstract" vertex="1">
+                    <mxGeometry height="24" width="600" x="2796" y="3584" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_m3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="1 = exactly one &amp;nbsp;&amp;nbsp; * or 0..* = zero or more" vertex="1">
+                    <mxGeometry height="24" width="600" x="2796" y="3610" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

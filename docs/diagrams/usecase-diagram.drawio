@@ -1,0 +1,184 @@
+<mxfile host="65bd71144e">
+    <diagram name="EMS Use Case Diagram" id="ems_usecase_v1">
+        <mxGraphModel dx="2636" dy="1275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="boundary" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;spacingLeft=10;fontSize=14;" value="Employee Management System" vertex="1">
+                    <mxGeometry height="1010" width="640" x="300" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Login" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="59" as="geometry"/>
+                </mxCell>
+                <mxCell id="logout" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Logout" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="149" as="geometry"/>
+                </mxCell>
+                <mxCell id="view" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="View Employees" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="239" as="geometry"/>
+                </mxCell>
+                <mxCell id="search" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Search / Filter&lt;br&gt;Employees" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="329" as="geometry"/>
+                </mxCell>
+                <mxCell id="add" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Add Employee" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="419" as="geometry"/>
+                </mxCell>
+                <mxCell id="update" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Update Employee" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="dept" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Manage Departments" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="599" as="geometry"/>
+                </mxCell>
+                <mxCell id="delete" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Delete Employee" vertex="1">
+                    <mxGeometry height="62" width="210" x="35" y="689" as="geometry"/>
+                </mxCell>
+                <mxCell id="creds" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Verify Credentials" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="59" as="geometry"/>
+                </mxCell>
+                <mxCell id="salary" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Calculate Salary" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="valid" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Validate Input" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="confirm" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Confirm Deletion" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="689" as="geometry"/>
+                </mxCell>
+                <mxCell id="save" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Save Data to File" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="809" as="geometry"/>
+                </mxCell>
+                <mxCell id="load" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Load Saved Data" vertex="1">
+                    <mxGeometry height="62" width="210" x="395" y="899" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" parent="boundary" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Add, Update, Delete and Manage Departments&lt;br&gt;automatically trigger &#39;Save Data to File&#39;.&lt;br&gt;&#39;Load Saved Data&#39; runs once at application start." vertex="1">
+                    <mxGeometry height="100" width="290" x="15" y="835" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=12;" value="Admin / HR Employee" vertex="1">
+                    <mxGeometry height="80" width="40" x="-170" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="files" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=12;" value="Data Files&lt;br&gt;(CSV)" vertex="1">
+                    <mxGeometry height="80" width="40" x="1090" y="885" as="geometry"/>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="login" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="logout" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="view" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="search" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="add" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="update" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="dept" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="admin" style="endArrow=none;html=1;" target="delete" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="login" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="creds" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="view" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="salary" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="search" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="salary" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="add" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="valid" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="update" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="valid" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e13" edge="1" parent="1" source="dept" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="valid" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" edge="1" parent="1" source="delete" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" target="confirm" value="«include»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e15" edge="1" parent="1" source="files" style="endArrow=none;html=1;" target="save" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="files" style="endArrow=none;html=1;" target="load" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="note" style="dashed=1;endArrow=none;html=1;" target="save" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_box" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;spacingLeft=10;fontSize=14;" value="Legend" vertex="1">
+                    <mxGeometry height="567" width="420" x="1010" y="33" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Use case colors&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="300" x="1024" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_e0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+                    <mxGeometry height="38" width="70" x="1028" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_et0" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Blue: user goal.&lt;/b&gt; Something the Admin / HR employee starts from the menu" vertex="1">
+                    <mxGeometry height="46" width="306" x="1110" y="108" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_e1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+                    <mxGeometry height="38" width="70" x="1028" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_et1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Yellow: supporting step.&lt;/b&gt; Always runs inside a goal (included)" vertex="1">
+                    <mxGeometry height="46" width="306" x="1110" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_e2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+                    <mxGeometry height="38" width="70" x="1028" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_et2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Green: file operation.&lt;/b&gt; Reads or writes the CSV data files" vertex="1">
+                    <mxGeometry height="46" width="306" x="1110" y="212" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Actors&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="300" x="1024" y="274" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_a1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="" vertex="1">
+                    <mxGeometry height="48" width="24" x="1046" y="304" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_at1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Primary actor:&lt;/b&gt; the person who uses the application (Admin / HR employee)" vertex="1">
+                    <mxGeometry height="48" width="306" x="1110" y="304" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_a2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="" vertex="1">
+                    <mxGeometry height="48" width="24" x="1046" y="368" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_at2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Secondary actor:&lt;/b&gt; an external system the application talks to (the CSV files)" vertex="1">
+                    <mxGeometry height="48" width="306" x="1110" y="368" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Lines&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="22" width="300" x="1024" y="432" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l1" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1028" y="476" as="sourcePoint"/>
+                        <mxPoint x="1098" y="476" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Association:&lt;/b&gt; the actor takes part in this use case" vertex="1">
+                    <mxGeometry height="30" width="306" x="1110" y="462" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_l2" edge="1" parent="1" style="dashed=1;endArrow=open;endFill=0;html=1;labelBackgroundColor=#ffffff;fontSize=10;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1028" y="514" as="sourcePoint"/>
+                        <mxPoint x="1098" y="514" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_lt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;«include»:&lt;/b&gt; the use case at the tail always runs the one at the arrow" vertex="1">
+                    <mxGeometry height="36" width="306" x="1110" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_n" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;" value="" vertex="1">
+                    <mxGeometry height="26" width="70" x="1028" y="546" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_nt" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;" value="&lt;b&gt;Note:&lt;/b&gt; extra explanation" vertex="1">
+                    <mxGeometry height="30" width="306" x="1110" y="544" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

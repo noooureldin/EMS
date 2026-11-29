@@ -1,0 +1,97 @@
+<mxfile host="65bd71144e">
+    <diagram name="GUI Navigation" id="p_13_navigation">
+        <mxGraphModel dx="1651" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=top;fontStyle=1;fontSize=16;" value="GUI navigation: how the screens connect" vertex="1">
+                    <mxGeometry height="28" width="360" x="40" y="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Add and Search / Update share EmployeeFormPanel.&lt;br&gt;Every panel refreshes its data when it is shown." vertex="1">
+                    <mxGeometry height="84" width="320" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="exitf" parent="1" style="shape=endState;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="28" width="28" x="136" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Login Screen&lt;/b&gt;&lt;br&gt;LoginFrame · Person 4&lt;br&gt;520 x 580, centered" vertex="1">
+                    <mxGeometry height="100" width="240" x="40" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="main" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;rounded=1;arcSize=3;fillColor=#fffbe6;strokeColor=#d6b656;spacingLeft=10;fontSize=13;" value="Main Window (MainFrame, CardLayout) · Person 3" vertex="1">
+                    <mxGeometry height="660" width="700" x="400" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="side" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#1F2937;strokeColor=#111827;fontColor=#E5E7EB;" value="&lt;b&gt;Sidebar navigation&lt;/b&gt;&lt;br&gt;&lt;br&gt;Dashboard&lt;br&gt;Add Employee&lt;br&gt;View Employees&lt;br&gt;Search / Update&lt;br&gt;Departments&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#DC2626;&quot;&gt;Logout&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="250" width="220" x="30" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="dash" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#ffffff;strokeColor=#d6b656;" value="&lt;b&gt;Dashboard&lt;/b&gt;&lt;br&gt;DashboardPanel · Person 3" vertex="1">
+                    <mxGeometry height="76" width="240" x="430" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="add" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#ffffff;strokeColor=#d6b656;" value="&lt;b&gt;Add Employee&lt;/b&gt;&lt;br&gt;AddEmployeePanel · Person 2" vertex="1">
+                    <mxGeometry height="76" width="240" x="430" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="view" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#ffffff;strokeColor=#d6b656;" value="&lt;b&gt;View Employees&lt;/b&gt;&lt;br&gt;ViewEmployeesPanel · Person 3" vertex="1">
+                    <mxGeometry height="76" width="240" x="430" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="srch" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#ffffff;strokeColor=#d6b656;" value="&lt;b&gt;Search / Update&lt;/b&gt;&lt;br&gt;SearchUpdatePanel · Person 3" vertex="1">
+                    <mxGeometry height="76" width="240" x="430" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="dept" parent="main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fontSize=12;fillColor=#ffffff;strokeColor=#d6b656;" value="&lt;b&gt;Departments&lt;/b&gt;&lt;br&gt;DepartmentPanel · Person 4" vertex="1">
+                    <mxGeometry height="76" width="240" x="430" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="n0" edge="1" parent="1" source="login" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.4000;entryPerimeter=0;endArrow=block;endFill=1;" target="side" value="valid credentials">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="n1" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;endArrow=block;endFill=1;" target="dash" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="375"/>
+                            <mxPoint x="740" y="138"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n2" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;endArrow=block;endFill=1;" target="add" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="375"/>
+                            <mxPoint x="740" y="248"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n3" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;endArrow=block;endFill=1;" target="view" value="">
+                    <mxGeometry relative="1" x="-0.5431" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="375"/>
+                            <mxPoint x="740" y="358"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n4" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;endArrow=block;endFill=1;" target="srch" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="375"/>
+                            <mxPoint x="740" y="468"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n5" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;endArrow=block;endFill=1;" target="dept" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="375"/>
+                            <mxPoint x="740" y="578"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n6" edge="1" parent="1" source="side" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=1.0000;entryPerimeter=0;endArrow=block;endFill=1;" target="login" value="Logout">
+                    <mxGeometry relative="1" x="-0.098" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="540" y="770"/>
+                            <mxPoint x="160" y="770"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="n7" edge="1" parent="1" source="login" style="html=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.4583;exitY=0.0000;exitPerimeter=0;entryX=0.5000;entryY=1.0000;entryPerimeter=0;endArrow=block;endFill=1;" target="exitf" value="Exit button">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

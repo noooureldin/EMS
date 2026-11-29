@@ -1,0 +1,157 @@
+<mxfile host="65bd71144e">
+    <diagram name="Wireframe 2 - Dashboard" id="p_15_wireframe_2_dashboard">
+        <mxGraphModel dx="1651" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="w1" parent="1" style="html=1;whiteSpace=wrap;fontSize=18;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="Screen 2: Dashboard (DashboardPanel inside MainFrame)" vertex="1">
+                    <mxGeometry height="30" width="600" x="40" y="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="w2" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#F3F4F6;strokeColor=#9CA3AF;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=16;" value="" vertex="1">
+                    <mxGeometry height="700" width="1100" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="w3" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=#E5E7EB;strokeColor=#9CA3AF;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=16;spacingLeft=64;" value="Employee Management System" vertex="1">
+                    <mxGeometry height="32" width="1100" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="w4" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#F87171;strokeColor=none;strokeWidth=1;fontStyle=0;shape=ellipse;perimeter=ellipsePerimeter;" value="" vertex="1">
+                    <mxGeometry height="11" width="11" x="54" y="71" as="geometry"/>
+                </mxCell>
+                <mxCell id="w5" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#FBBF24;strokeColor=none;strokeWidth=1;fontStyle=0;shape=ellipse;perimeter=ellipsePerimeter;" value="" vertex="1">
+                    <mxGeometry height="11" width="11" x="72" y="71" as="geometry"/>
+                </mxCell>
+                <mxCell id="w6" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#34D399;strokeColor=none;strokeWidth=1;fontStyle=0;shape=ellipse;perimeter=ellipsePerimeter;" value="" vertex="1">
+                    <mxGeometry height="11" width="11" x="90" y="71" as="geometry"/>
+                </mxCell>
+                <mxCell id="w7" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#1F2937;strokeColor=none;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="668" width="220" x="40" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="w8" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#E5E7EB;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="EMS&lt;br&gt;Employee Management" vertex="1">
+                    <mxGeometry height="40" width="180" x="60" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="w9" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#FFFFFF;align=left;verticalAlign=middle;fillColor=#2563EB;strokeColor=none;strokeWidth=1;fontStyle=1;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="Dashboard" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="w10" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#E5E7EB;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="Add Employee" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="228" as="geometry"/>
+                </mxCell>
+                <mxCell id="w11" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#E5E7EB;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="View Employees" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="278" as="geometry"/>
+                </mxCell>
+                <mxCell id="w12" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#E5E7EB;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="Search / Update" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="328" as="geometry"/>
+                </mxCell>
+                <mxCell id="w13" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#E5E7EB;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="Departments" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="378" as="geometry"/>
+                </mxCell>
+                <mxCell id="w14" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#FCA5A5;align=left;verticalAlign=middle;fillColor=#374151;strokeColor=none;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;spacingLeft=16;" value="Logout" vertex="1">
+                    <mxGeometry height="40" width="196" x="52" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="w15" parent="1" style="html=1;whiteSpace=wrap;fontSize=26;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="Welcome, Admin" vertex="1">
+                    <mxGeometry height="40" width="816" x="292" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="w16" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="Use the menu on the left to manage employees and departments." vertex="1">
+                    <mxGeometry height="24" width="816" x="292" y="158" as="geometry"/>
+                </mxCell>
+                <mxCell id="w17" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=2;spacingLeft=0;" value="Optional extras (needs EmployeeManager in DashboardPanel; update the class diagram if you add them)" vertex="1">
+                    <mxGeometry height="20" width="816" x="292" y="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="w18" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#6B7280;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=16;dashed=1;" value="" vertex="1">
+                    <mxGeometry height="112" width="256" x="292" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="w19" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="Employees" vertex="1">
+                    <mxGeometry height="22" width="216" x="312" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="w20" parent="1" style="html=1;whiteSpace=wrap;fontSize=24;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="12" vertex="1">
+                    <mxGeometry height="44" width="216" x="312" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="w21" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#6B7280;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=16;dashed=1;" value="" vertex="1">
+                    <mxGeometry height="112" width="256" x="572" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="w22" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="Departments" vertex="1">
+                    <mxGeometry height="22" width="216" x="592" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="w23" parent="1" style="html=1;whiteSpace=wrap;fontSize=24;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="5" vertex="1">
+                    <mxGeometry height="44" width="216" x="592" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="w24" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#6B7280;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=16;dashed=1;" value="" vertex="1">
+                    <mxGeometry height="112" width="256" x="852" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="w25" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="Monthly payroll" vertex="1">
+                    <mxGeometry height="22" width="216" x="872" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="w26" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="145,000 EGP" vertex="1">
+                    <mxGeometry height="44" width="216" x="872" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="w27" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="1" vertex="1">
+                    <mxGeometry height="22" width="22" x="264" y="121" as="geometry"/>
+                </mxCell>
+                <mxCell id="w28" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="2" vertex="1">
+                    <mxGeometry height="22" width="22" x="232" y="186" as="geometry"/>
+                </mxCell>
+                <mxCell id="w29" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="3" vertex="1">
+                    <mxGeometry height="22" width="22" x="232" y="708" as="geometry"/>
+                </mxCell>
+                <mxCell id="w30" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="4" vertex="1">
+                    <mxGeometry height="22" width="22" x="264" y="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="w31" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;fontColor=#111827;align=center;verticalAlign=middle;fillColor=#FFFBEB;strokeColor=#F59E0B;strokeWidth=1;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=12;" value="" vertex="1">
+                    <mxGeometry height="316" width="460" x="1170" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="w32" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="DashboardPanel · Person 3" vertex="1">
+                    <mxGeometry height="26" width="428" x="1186" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="w33" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="1" vertex="1">
+                    <mxGeometry height="22" width="22" x="1186" y="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="w34" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="welcomeLabel" vertex="1">
+                    <mxGeometry height="32" width="180" x="1216" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="w35" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="JLabel: &quot;Welcome, Admin&quot;" vertex="1">
+                    <mxGeometry height="32" width="214" x="1400" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="w36" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="2" vertex="1">
+                    <mxGeometry height="22" width="22" x="1186" y="151" as="geometry"/>
+                </mxCell>
+                <mxCell id="w37" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="navigation bar" vertex="1">
+                    <mxGeometry height="32" width="180" x="1216" y="146" as="geometry"/>
+                </mxCell>
+                <mxCell id="w38" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="MainFrame.buildNavigationBar()" vertex="1">
+                    <mxGeometry height="32" width="214" x="1400" y="146" as="geometry"/>
+                </mxCell>
+                <mxCell id="w39" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="3" vertex="1">
+                    <mxGeometry height="22" width="22" x="1186" y="187" as="geometry"/>
+                </mxCell>
+                <mxCell id="w40" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="Logout" vertex="1">
+                    <mxGeometry height="32" width="180" x="1216" y="182" as="geometry"/>
+                </mxCell>
+                <mxCell id="w41" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="MainFrame.handleLogout() back to login" vertex="1">
+                    <mxGeometry height="32" width="214" x="1400" y="182" as="geometry"/>
+                </mxCell>
+                <mxCell id="w42" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#F97316;strokeColor=#C2410C;strokeWidth=1;fontStyle=1;shape=ellipse;perimeter=ellipsePerimeter;" value="4" vertex="1">
+                    <mxGeometry height="22" width="22" x="1186" y="223" as="geometry"/>
+                </mxCell>
+                <mxCell id="w43" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="stat cards" vertex="1">
+                    <mxGeometry height="32" width="180" x="1216" y="218" as="geometry"/>
+                </mxCell>
+                <mxCell id="w44" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#6B7280;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="optional JPanels (not in class diagram)" vertex="1">
+                    <mxGeometry height="32" width="214" x="1400" y="218" as="geometry"/>
+                </mxCell>
+                <mxCell id="w45" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;spacingLeft=0;" value="Behavior" vertex="1">
+                    <mxGeometry height="20" width="428" x="1186" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="w46" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="• Shown right after a successful login" vertex="1">
+                    <mxGeometry height="20" width="428" x="1186" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="w47" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="• Active menu item = current panel" vertex="1">
+                    <mxGeometry height="20" width="428" x="1186" y="304" as="geometry"/>
+                </mxCell>
+                <mxCell id="w48" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="• (Theme.styleSidebarButton)" vertex="1">
+                    <mxGeometry height="20" width="428" x="1186" y="324" as="geometry"/>
+                </mxCell>
+                <mxCell id="w49" parent="1" style="html=1;whiteSpace=wrap;fontSize=11;fontColor=#111827;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=0;spacingLeft=0;" value="• Sidebar is 220 px wide on every screen" vertex="1">
+                    <mxGeometry height="20" width="428" x="1186" y="344" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

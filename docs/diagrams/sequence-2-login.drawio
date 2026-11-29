@@ -1,0 +1,209 @@
+<mxfile host="65bd71144e">
+    <diagram name="Sequence 2 - Login" id="p_04_sequence_2_login">
+        <mxGraphModel dx="1835" dy="1039" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="frame" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;fillColor=#eef2f8;strokeColor=#6c8ebf;spacingLeft=10;fontSize=14;" value="Sequence 2: Login" vertex="1">
+                    <mxGeometry height="994" width="1347" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="rg_F2_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f9d6d5;" value="" vertex="1">
+                    <mxGeometry height="98" width="1263" x="67" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="rg_F2_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#dff0d8;" value="" vertex="1">
+                    <mxGeometry height="590" width="1263" x="67" y="354" as="geometry"/>
+                </mxCell>
+                <mxCell id="rg_F7_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#dff0d8;" value="" vertex="1">
+                    <mxGeometry height="332" width="1235" x="81" y="498" as="geometry"/>
+                </mxCell>
+                <mxCell id="rg_F7_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f9d6d5;" value="" vertex="1">
+                    <mxGeometry height="90" width="1235" x="81" y="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_admin" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" value="Admin" vertex="1">
+                    <mxGeometry height="914" width="130" x="60" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_lf" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fillColor=#f4dd96;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="LoginFrame" vertex="1">
+                    <mxGeometry height="914" width="130" x="357" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_auth" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fillColor=#b9d9b0;strokeColor=#82b366;fontStyle=1;fontSize=12;" value="AuthService" vertex="1">
+                    <mxGeometry height="914" width="130" x="616" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_main" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fillColor=#f4dd96;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Main" vertex="1">
+                    <mxGeometry height="914" width="130" x="776" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_mf" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fillColor=#f4dd96;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="MainFrame" vertex="1">
+                    <mxGeometry height="914" width="130" x="1207" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="F7" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;height=22;fontSize=11;fillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="422" width="1235" x="81" y="498" as="geometry"/>
+                </mxCell>
+                <mxCell id="FC7" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#2e6b2e;fontStyle=1;" value="[valid credentials]" vertex="1">
+                    <mxGeometry height="20" width="130" x="137" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="FD13" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="81" y="830" as="sourcePoint"/>
+                        <mxPoint x="1316" y="830" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FT13" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#a3312f;fontStyle=1;" value="[invalid credentials]" vertex="1">
+                    <mxGeometry height="20" width="143" x="89" y="832" as="geometry"/>
+                </mxCell>
+                <mxCell id="F2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;height=22;fontSize=11;fillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="688" width="1263" x="67" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="FC2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#a3312f;fontStyle=1;" value="[a field is empty]" vertex="1">
+                    <mxGeometry height="20" width="124" x="123" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="FD4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="67" y="354" as="sourcePoint"/>
+                        <mxPoint x="1330" y="354" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FT4" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#2e6b2e;fontStyle=1;" value="[both fields filled]" vertex="1">
+                    <mxGeometry height="20" width="137" x="75" y="356" as="geometry"/>
+                </mxCell>
+                <mxCell id="B0" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="70" width="10" x="676" y="416" as="geometry"/>
+                </mxCell>
+                <mxCell id="B1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="178" width="10" x="836" y="636" as="geometry"/>
+                </mxCell>
+                <mxCell id="m0" edge="1" parent="1" source="L_admin" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0.1028;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.1028;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_lf" value="enter username + password, click Login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m1" edge="1" parent="1" source="L_lf" style="html=1;endArrow=block;endFill=1;rounded=0;exitX=0.5;exitY=0.1575;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.1882;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_lf" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="468" y="214"/>
+                            <mxPoint x="468" y="242"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="validateInput()" vertex="1">
+                    <mxGeometry height="20" width="110" x="476" y="218" as="geometry"/>
+                </mxCell>
+                <mxCell id="m3" edge="1" parent="1" source="L_lf" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0.2845;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.2845;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_admin" value="show &quot;Please enter both username and password&quot;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m5" edge="1" parent="1" source="L_lf" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0.3873;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.3873;entryDx=-5;entryDy=0;entryPerimeter=0;" target="L_auth" value="authenticate(username, password)">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m6" edge="1" parent="1" source="L_auth" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0.4464;exitDx=-5;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.4464;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_lf" value="true / false">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m8" edge="1" parent="1" source="L_lf" style="html=1;endArrow=block;endFill=1;rounded=0;exitX=0.5;exitY=0.5449;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5755;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_lf" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="468" y="568"/>
+                            <mxPoint x="468" y="596"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mt8" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="dispose()" vertex="1">
+                    <mxGeometry height="20" width="71" x="476" y="572" as="geometry"/>
+                </mxCell>
+                <mxCell id="m9" edge="1" parent="1" source="L_lf" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0.6280;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.6280;entryDx=-5;entryDy=0;entryPerimeter=0;" target="L_main" value="onLoginSuccess.run()">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m10" edge="1" parent="1" source="L_main" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0.6871;exitDx=5;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.6871;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_mf" value="new MainFrame(employeeManager, departmentManager, onLogout)">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m11" edge="1" parent="1" source="L_mf" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0.7462;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.7462;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_admin" value="show Dashboard with welcome message">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m12" edge="1" parent="1" source="L_main" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0.8053;exitDx=-5;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.8053;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_lf" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m14" edge="1" parent="1" source="L_lf" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0.9081;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.9081;entryDx=0;entryDy=0;entryPerimeter=0;" target="L_admin" value="show &quot;Incorrect username or password&quot;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_box" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=top;startSize=30;collapsible=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;spacingLeft=10;fontSize=14;" value="Legend" vertex="1">
+                    <mxGeometry height="466" width="340" x="1420" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Participants (lifelines)&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="300" x="1431" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_p0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="20" width="56" x="1435" y="139" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_pt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Actor: the person using the app" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="136" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_p1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4dd96;strokeColor=#d6b656;" value="" vertex="1">
+                    <mxGeometry height="20" width="56" x="1435" y="167" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_pt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="GUI class (Swing)" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_p2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b9d9b0;strokeColor=#82b366;" value="" vertex="1">
+                    <mxGeometry height="20" width="56" x="1435" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_pt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Service class (business logic)" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_p3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#efa9a5;strokeColor=#b85450;" value="" vertex="1">
+                    <mxGeometry height="20" width="56" x="1435" y="223" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_pt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Storage class (files)" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Messages&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="300" x="1431" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_m1" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1435" y="295" as="sourcePoint"/>
+                        <mxPoint x="1491" y="295" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_mt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Call: a method is invoked" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="282" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_m2" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;endFill=0;rounded=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1435" y="323" as="sourcePoint"/>
+                        <mxPoint x="1491" y="323" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lg_mt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Return: the result or an exception comes back" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_ab" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="24" width="10" x="1459" y="339" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_abt" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="Activation bar: the method is running" vertex="1">
+                    <mxGeometry height="26" width="240" x="1505" y="338" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_h3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Frames&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="300" x="1431" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_f1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;alt&lt;/b&gt;: if / else, only one branch runs" vertex="1">
+                    <mxGeometry height="22" width="310" x="1435" y="398" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_f2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;opt&lt;/b&gt;: optional step, runs only if the condition is true" vertex="1">
+                    <mxGeometry height="22" width="310" x="1435" y="422" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_f3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="[text in brackets] = the condition" vertex="1">
+                    <mxGeometry height="22" width="310" x="1435" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="nt1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff9e5;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;" value="Login details&lt;br&gt;- Enter key triggers Login (default button)&lt;br&gt;- Demo credentials: admin / admin123&lt;br&gt;- On a wrong login the password field is&lt;br&gt;&amp;nbsp;&amp;nbsp;cleared and LoginFrame stays open&lt;br&gt;- The same managers are reused after logout" vertex="1">
+                    <mxGeometry height="130" width="340" x="1417" y="584" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_rg0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#82b366;fillColor=#dff0d8;" value="" vertex="1">
+                    <mxGeometry height="22" width="56" x="1435" y="476" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_rgt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b style=&quot;color:#2e6b2e&quot;&gt;Accepted&lt;/b&gt;: the action goes through" vertex="1">
+                    <mxGeometry height="28" width="250" x="1505" y="474" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_rg1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;fillColor=#f9d6d5;" value="" vertex="1">
+                    <mxGeometry height="22" width="56" x="1435" y="506" as="geometry"/>
+                </mxCell>
+                <mxCell id="lg_rgt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b style=&quot;color:#a3312f&quot;&gt;Not accepted&lt;/b&gt;: rejected, an error or a cancel (nothing changes)" vertex="1">
+                    <mxGeometry height="28" width="250" x="1505" y="504" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
